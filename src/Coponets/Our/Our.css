@@ -1,0 +1,88 @@
+.card-1 {
+    width: 395px;
+    height: 515px;
+    opacity: 1;
+    top: 5978.95px;
+    left: 759.1px;
+    border-radius: 10.42px;
+    box-shadow: 1px 1px 1px 1px rgba(0, 0, 0, 0.277);
+    overflow: hidden;
+}
+
+.b {
+    overflow: hidden;
+}
+
+.card-1 h1 {
+    font-family: "Manrope";
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 20.84px;
+    line-height: 37.51px;
+    letter-spacing: -3%;
+    padding: 10px;
+
+}
+
+.card-1 p {
+    font-family: "Manrope";
+    padding: 10px;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16.67px;
+    line-height: 31.25px;
+    letter-spacing: -2%;
+
+}
+
+#our {
+    padding-top: 160px;
+    padding-bottom: 90px;
+}
+
+.card-1:hover {
+    background-color: rgba(0, 0, 255, 0.19);
+    transition: 0.5s;
+
+}
+
+.car-cn {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+}
+
+.bm {
+    width: 386px;
+    height: 85px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    top: 6119.59px;
+    left: 1185.2px;
+    opacity: 1;
+    border-radius: 10.42px;
+    margin-bottom: 40px;
+
+}
+
+.bm:hover {
+    box-shadow: 1px 1px 1px 1px rgba(0, 0, 0, 0.19);
+}
+
+.bm p {
+    font-family: "Manrope";
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 18.75px;
+    line-height: 31.25px;
+    letter-spacing: -3%;
+    color: rgba(5, 25, 43, 1);
+    padding-bottom: 10px;
+}
+
+.sed {
+    flex-wrap: wrap;
+
+}

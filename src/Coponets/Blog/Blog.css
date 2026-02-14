@@ -1,0 +1,143 @@
+.blog-cn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.blog-t h2 {
+    font-family: "Hauora";
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    color: rgba(55, 125, 241, 1);
+    padding-bottom: 10px;
+}
+
+.blog-t h1 {
+    font-family: "Manrope";
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 42px;
+    line-height: 49.05px;
+    letter-spacing: -3%;
+    color: rgba(5, 25, 43, 1);
+    padding-bottom: 10px;
+}
+
+.blog-t p {
+    font-family: "Manrope";
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16.35px;
+    line-height: 30.66px;
+    letter-spacing: -2%;
+    color: rgba(100, 96, 125, 1);
+}
+
+.btn-2 {
+    width: 165.55528259277344px;
+    height: 48.031471252441406px;
+    opacity: 1;
+    border-radius: 48.03px;
+    background-color: rgba(55, 125, 241, 1);
+    font-family: "Gilroy-SemiBold";
+    font-weight: 400;
+    font-style: ☞;
+    font-size: 16.35px;
+    line-height: 30.66px;
+    letter-spacing: -2%;
+    text-align: center;
+    border: none;
+    color: white;
+    margin-top: 15px;
+}
+
+.btn-2:hover {
+    background-color: white;
+    color: blue;
+    transition: 0.5s;
+    border: 1px solid blue;
+
+}
+
+#blog {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.blog-y h1 {
+    font-family: "Manrope";
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 16.35px;
+    line-height: 30.66px;
+    letter-spacing: -3%;
+    color: rgba(5, 25, 43, 1);
+}
+
+.blog-y p {
+    font-family: "Manrope";
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16.35px;
+    line-height: 30.66px;
+    letter-spacing: -2%;
+    color: rgba(100, 96, 125, 1);
+
+}
+
+.blog-y {
+    padding-top: 546px;
+}
+
+.blog-f h1 {
+    font-family: "Manrope";
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 16.35px;
+    line-height: 30.66px;
+    letter-spacing: -3%;
+    color: rgba(5, 25, 43, 1);
+}
+
+.blog-f p {
+    font-family: "Manrope";
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16.35px;
+    line-height: 30.66px;
+    letter-spacing: -2%;
+    color: rgba(100, 96, 125, 1);
+}
+
+.blog-f {
+    padding-top: 146px;
+}
+
+.blog-m h1 {
+    font-family: "Manrope";
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 16.35px;
+    line-height: 30.66px;
+    letter-spacing: -3%;
+    color: rgba(5, 25, 43, 1);
+}
+
+.blog-m p {
+    font-family: "Manrope";
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16.35px;
+    line-height: 30.66px;
+    letter-spacing: -2%;
+    color: rgba(100, 96, 125, 1);
+}
+
+.blog-m {
+    padding-bottom: 150px;
+}

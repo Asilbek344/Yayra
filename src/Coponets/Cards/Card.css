@@ -1,0 +1,120 @@
+.card {
+    width: 380px;
+    height: 350px;
+    top: 193px;
+    opacity: 1;
+    border-radius: 20px;
+    padding: 40px;
+    background-color: white;
+}
+
+#Cards {
+    padding-top: 40px;
+    background-color: rgba(245, 248, 255, 1);
+}
+
+.m {
+    font-family: "Manrope";
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 42px;
+    line-height: 60px;
+    letter-spacing: -3%;
+    text-align: center;
+    color: rgba(5, 25, 43, 1);
+    padding-top: 20px;
+}
+
+.n {
+    font-family: "Manrope";
+    font-weight: 400;
+    font-style: Medium;
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: -2%;
+    text-align: center;
+    color: rgba(100, 96, 125, 1);
+    padding-bottom: 40px;
+}
+
+.card h1 {
+    font-family: "Manrope";
+    padding-top: 10px;
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 24px;
+    line-height: 60px;
+    letter-spacing: -3%;
+    color: rgba(22, 1, 44, 1);
+
+}
+
+.card p {
+    font-family: "Manrope";
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16px;
+    line-height: 30px;
+    letter-spacing: -2%;
+    color: rgba(100, 96, 125, 1);
+    padding-top: 10px;
+}
+
+.card h2 {
+    padding-top: 10px;
+    font-family: "Manrope";
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 16px;
+    line-height: 16px;
+    letter-spacing: 0%;
+    color: rgba(55, 125, 241, 1);
+
+}
+
+.card:hover {
+    background-color: rgba(55, 126, 241, 0.492);
+    color: white;
+    opacity: 1;
+    transition: 0.5s;
+    box-shadow: 4px 3px 2px 1px gray;
+}
+
+.cards {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 30x;
+}
+
+.nm {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.btn-4 {
+    width: 259px;
+    height: 60px;
+    opacity: 1;
+    border-radius: 10px;
+    background-color: rgba(55, 125, 241, 1);
+    font-family: "Hauora";
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    color: #fff;
+    border: none;
+}
+.btn-4:hover{
+    background-color: #fff;
+    color: blue;
+    border: 1px solid blue;
+    transition: 0.5s;
+}

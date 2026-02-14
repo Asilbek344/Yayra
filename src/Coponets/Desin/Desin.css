@@ -1,0 +1,85 @@
+.des {
+    background-image: url(./imeges/Gw.jpg);
+    height: 565px;
+    width: 1238px;
+    top: 2198.65px;
+    left: 341px;
+    border-top-left-radius: 200px;
+    border-top-right-radius: 200px;
+    border-bottom-left-radius: 200px;
+    opacity: 0.4;
+    background-repeat: no-repeat;
+    transition: 0.5s;
+    background-size: cover;
+    background-position: center;
+
+}
+
+.des:hover {
+    opacity: 6;
+}
+
+.des h1 {
+    padding-top: 120px;
+    font-family: "Manrope";
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 48px;
+    line-height: 60px;
+    letter-spacing: -3%;
+    text-align: center;
+    color: rgba(255, 255, 255, 1);
+    text-shadow:  2px 2px 2px black;
+}
+
+.des p {
+      text-shadow:  2px 2px 2px black;
+    padding-top: 40px;
+    font-family: "Hauora";
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 24px;
+    line-height: 30px;
+    letter-spacing: -2%;
+    text-align: center;
+    color: rgba(255, 255, 255, 1);
+}
+
+.br {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 30px;
+}
+
+.btn-3 {
+    width: 241.63372802734375px;
+    height: 66.38749694824219px;
+    opacity: 1;
+    border-radius: 47px;
+    background-color: rgba(55, 125, 241, 1);
+    font-family: "Hauora";
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 24px;
+    line-height: 30px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: rgba(255, 255, 255, 1);
+    border: none;
+}
+
+.btn-3:hover {
+    background-color: white;
+    color: blue;
+    border: 1px solid blue;
+    transition: 0.5s;
+}
+
+.btn-3::after {
+    transition: 0.5s;
+    transform: matrix3d(100%);
+}
+#desin{
+        background-color:rgba(245, 248, 255, 1);
+}

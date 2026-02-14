@@ -1,0 +1,235 @@
+.header-cn{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.header-cn ul{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.header-cn ul li a {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-decoration: none;
+    color: rgba(5, 25, 43, 1);
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.header-cn ul li a:hover {
+    color: rgba(15, 45, 75, 1); 
+}
+
+.header-cn ul li a:active {
+    color: rgba(2, 15, 28, 1); /* to‘qroq */
+}
+
+.header-cn ul li a::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -4px;
+    width: 0;
+    height: 2px;
+    background-color: rgba(5, 25, 43, 1);
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.header-cn ul li a:hover::after {
+    width: 100%;
+    background-color: rgba(15, 45, 75, 1);
+}
+
+
+.logo {
+    font-family: "Mali", cursive;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 47px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: rgba(55, 125, 241, 1);
+    transition: all 0.4s ease; /* smooth animation */
+    cursor: pointer;
+    display: inline-block;
+    position: relative;
+}
+
+.logo:hover {
+    color: rgba(25, 75, 200, 1); /* biroz to‘qroq ko‘k */
+    transform: translateY(-5px) scale(1.05); /* biroz ko‘tariladi va kattalashadi */
+}
+
+.logo::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -5px;
+    width: 0%;
+    height: 3px;
+    background-color: rgba(55, 125, 241, 1);
+    transition: width 0.4s ease, left 0.4s ease;
+    transform: translateX(-50%);
+}
+
+.logo:hover::after {
+    width: 100%;
+}
+
+
+.fet {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    cursor: pointer;
+}
+
+/* Dropdown */
+.dropdown {
+    position: absolute;
+    top: 30px;
+    left: 0;
+    background: white;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    border-radius: 6px;
+    padding: 10px 15px;
+    opacity: 0;
+    transform: translateY(-10px);
+    transition: 0.3s ease;
+    pointer-events: none;
+}
+
+.dropdown p {
+    margin: 8px 0;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.dropdown p:hover {
+    color: rgba(15, 45, 75, 1);
+}
+
+.dropdown.active {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+header{
+    padding-top: 20px;
+    padding-bottom: 20px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 100; 
+    background-color: #fff;
+    box-shadow: 1px 1px 1px 1px  rgba(0, 0, 0, 0.311);
+    
+}
+.btn {
+    width: 137px;
+    height: 52px;
+    border-radius: 10px;
+    background-color: #fff; 
+    border: none;
+    cursor: pointer;
+    font-family: 'Manrope', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    color: rgba(5, 25, 43, 1);
+    margin-left: 10px;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.4s ease; 
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+
+.btn:hover {
+    color: #fff;
+    background-color: #007BFF; 
+    transform: translateY(-3px); 
+    box-shadow: 0 8px 12px rgba(0,0,0,0.15);
+}
+
+
+.btn::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 123, 255, 0.2);
+    transition: all 0.4s ease;
+    z-index: 0;
+    border-radius: 10px;
+}
+
+.btn:hover::before {
+    left: 0;
+}
+
+.btn span {
+    position: relative;
+    z-index: 1; 
+}
+
+.btn-1 {
+    width: 137px;
+    height: 52px;
+    border-radius: 10px;
+    background-color: #007BFF; 
+    border: none;
+    cursor: pointer;
+    font-family: 'Manrope', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    color: #fff; 
+    margin-left: 10px;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+
+.btn-1:hover {
+    background-color: #fff; 
+    color: #007BFF; 
+    transform: translateY(-3px);
+    box-shadow: 0 8px 12px rgba(0,0,0,0.15);
+}
+
+.btn-1::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: rgba(255,255,255,0.2); 
+    transition: all 0.4s ease;
+    z-index: 0;
+    border-radius: 10px;
+}
+
+.btn-1:hover::before {
+    left: 0;
+}
+
+.btn-1 span {
+    position: relative;
+    z-index: 1; 
+}

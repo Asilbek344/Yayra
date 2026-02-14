@@ -1,0 +1,103 @@
+.inp {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.ls {
+    width: 371px;
+    height: 228px;
+    top: 108.44px;
+    left: 1207px;
+    opacity: 1;
+    border-radius: 30px;
+
+}
+
+.kl {
+    width: 485px;
+    height: 301px;
+    top: 72px;
+    left: 341px;
+    opacity: 1;
+
+}
+
+.kl h1 {
+    font-family: "Manrope";
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 50px;
+    line-height: 60px;
+    letter-spacing: -3%;
+    color: rgba(255, 255, 255, 1);
+}
+
+.kl p {
+    font-family: "Manrope";
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: -2%;
+    color: rgba(255, 255, 255, 1);
+}
+
+#in {
+    background-color: rgba(5, 25, 43, 1);
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.put-1 {
+    width: 371px;
+    height: 60px;
+    top: 108.44px;
+    left: 1207px;
+    opacity: 0.2;
+    border-radius: 30px;
+    padding-left: 20px;
+    color: blue;
+    border: none;
+}
+
+.put-2 {
+    margin-top: 20px;
+    width: 371px;
+    height: 60px;
+    top: 108.44px;
+    left: 1207px;
+    opacity: 0.2;
+    border-radius: 30px;
+    padding-left: 20px;
+    color: blue;
+    border: none;
+}
+
+.by {
+    width: 371px;
+    margin-top: 20px;
+    height: 60px;
+    background-color: rgba(55, 125, 241, 1);
+    top: 276.44px;
+    left: 1207px;
+    opacity: 1;
+    border-radius: 30px;
+    border: none;
+    font-family: "Manrope";
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 16px;
+    line-height: 30px;
+    letter-spacing: 0%;
+    text-align: center;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 1);
+}
+
+.by:hover {
+    background-color: #fff;
+    border: 3px solid blue;
+    color: black;
+    transition: 0.5s;
+}

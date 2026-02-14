@@ -1,0 +1,45 @@
+.cn-l {
+    width: 1107px;
+    height: 446px;
+    top: 4315px;
+    left: 451.57px;
+    opacity: 1;
+    border-top-left-radius: 138.21px;
+    border-bottom-right-radius: 138.21px;
+    background: rgba(5, 25, 43, 1);
+    box-shadow: 15px 15px 40px 9.87px rgba(5, 25, 43, 0.05);
+
+}
+
+.me-1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 99px;
+}
+#hr{
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+.me-1 img {
+    padding-right: 190px;
+}
+
+.vet h1 {
+    color: rgba(255, 255, 255, 1);
+    font-family: "Manrope";
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+
+.vet p {
+    font-family: "Hauora";
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    color: rgba(188, 197, 217, 1);
+}

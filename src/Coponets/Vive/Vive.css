@@ -1,0 +1,61 @@
+.vi-cn h1 {
+    font-family: "Manrope";
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 64px;
+    line-height: 110.00000000000001%;
+    letter-spacing: -3%;
+    text-align: center;
+    color: rgba(5, 25, 43, 1);
+}
+
+.vi-cn p {
+    font-family: "Manrope";
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 24px;
+    line-height: 30px;
+    letter-spacing: -2%;
+    text-align: center;
+    color: rgba(100, 96, 125, 1);
+}
+#viv{
+    background-color:rgba(100, 96, 125, 0.274) ;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+.btn-5 {
+  width: 93px;
+  height: 38px;
+  background-color: #007bff;
+  border: none;
+  border-radius: 6px;
+  color: #ffffff;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-5:hover {
+  background-color: #0056b3;
+}
+.butl{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.btn-6 {
+  width: 93px;
+  height: 38px;
+  background-color: #01060a;
+  border: none;
+  border-radius: 6px;
+  color: #ffffff;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-6:hover {
+  background-color: #185596a3;
+}

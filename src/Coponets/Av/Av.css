@@ -1,0 +1,45 @@
+.av-1 {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+.av-1 h1{
+    font-family: "Manrope";
+font-weight: 800;
+font-style: ExtraBold;
+font-size: 34px;
+line-height: 46px;
+letter-spacing: -3%;
+color: rgba(5, 25, 43, 1);
+}
+
+.cv {
+    width: 222.125px;
+    height: 65px;
+    top: 3941px;
+    left: 792px;
+    opacity: 1;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.stsr{
+    font-size: 40px;
+    background-color: rgba(100, 96, 125, 1);
+    border-radius: 5px;
+}
+
+.cv p {
+    font-family: "Gilroy-SemiBold";
+    font-weight: 400;
+    font-style: ☞;
+    font-size: 20px;
+    line-height: 32px;
+    letter-spacing: -2%;
+    color: rgba(100, 96, 125, 1);
+}
+#av{
+    padding-top: 70px;
+    padding-bottom: 50px;
+
+}
